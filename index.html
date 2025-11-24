@@ -9,8 +9,6 @@
 </head>
 
 <body>
-    <div id="particles"></div>
-
     <header>
         <div class="container">
             <ul class="header_blok">
@@ -21,7 +19,7 @@
             </ul>
             <hr>
             <p class="header_text">Assalomu alaykum , avvalombor Guruhimizga xush kelibsiz , barcha guruhlarni qoidalari
-                bolagni kabi bizni gurihni ham oz qoidalari bor tanishib chiqsangiz xursand bo'lamiz</p>
+                bolgani kabi bizni gurihni ham oz qoidalari bor tanishib chiqsangiz xursand bo'lamiz</p>
         </div>
     </header>
     <section>
@@ -119,26 +117,6 @@
             icon.style.transform = "scale(1) rotate(0deg)";
         });
     });
-</script>
-
-<script>
-  function createParticles() {
-    const container = document.getElementById("particles");
-
-    for (let i = 0; i < 50; i++) {
-      const p = document.createElement("div");
-      p.classList.add("particle");
-
-      p.style.left = Math.random() * 100 + "vw";
-      p.style.animationDuration = 1 + Math.random() * 10 + "s";
-      p.style.animationDelay = Math.random() * 2 + "s";
-      p.style.opacity = Math.random();
-
-      container.appendChild(p);
-    }
-  }
-
-  createParticles();
 </script>
 
 
