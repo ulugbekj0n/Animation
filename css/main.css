@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+a {
+  text-decoration: none;
+}
+
+body {
+  background: #0f1e1e;
+  color: white;
+  overflow-x: hidden;
+}
+ul {
+  list-style: none;
+}
+.Konchi {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.komissar_link {
+  color: #76c7ff;
+  font-size: 17px;
+  font-weight: 600;
+}
+.komissar_span {
+  color: red;
+}
+.komissar_title {
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+}
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 15px;
+}
+
+.header_blok {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.header_link {
+  color: #76c7ff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.header_text {
+  margin-top: 10px;
+  text-align: center;
+  line-height: 22px;
+  color: #d6e8e8;
+}
+
+.rollar_blok {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.rollar_item {
+  width: 46%;
+  padding: 18px;
+  background: #122525;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid #1f3d3d;
+
+  animation: fadeIn 1s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rollar_item:hover {
+  background: #1a3535;
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.rol {
+  font-size: 19px;
+  margin-bottom: 8px;
+  color: #4dc2ff;
+}
+
+.rollar_item a {
+  color: #ffef9a;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.telegram {
+  width: 40px;
+  height: 40px;
+}
+
+.media {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; 
+  z-index: -1;
+  overflow: hidden;
+}
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+

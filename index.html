@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Mythic Qoidalar</title>
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <header>
+        <div class="container">
+            <ul class="header_blok">
+                <li><img class="logo" src="./images/qoidalarlogo.jpg" alt="vsdc"></li>
+                <a class="header_link" target="_blank" href="https://t.me/+7BZ0mVUcPc01NDZi">
+                    <li>Mythic Mafiya Qoidalar va asosiy rollar</li>
+                </a>
+            </ul>
+            <hr>
+            <p class="header_text">Assalomu alaykum , avvalombor Guruhimizga xush kelibsiz , barcha guruhlarni qoidalari
+                bolagni kabi bizni gurihni ham oz qoidalari bor tanishib chiqsangiz xursand bo'lamiz</p>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <p>Birinchi o'rinda o'zaro hurmat</p>
+            <p>Sokinish , bir-birini haqorat qilish mumkin emas</p>
+            <p>Iltimos sokinib qizlarga tizzlab tarbiyangizni korsatmang</p>
+            <p>Bizda Asosiy rollar bor:</p>
+            <h2 class="Konchi">Konchi</h2>
+            <h2 class="Konchi">Rais</h2>
+            <p>ularni osish , otish mumkin emas , kimligini bilib turib otish yoki o'ldirish mute ga sabab boladi akim
+                bolishidan qat'iy nazar</p>
+        </div>
+    </section>
+    <section class="rollar">
+        <div class="container">
+            <ul class="rollar_blok">
+                <li class="rollar_item">
+                    <h3 class="rol"> Kommisar Katani</h3>
+
+                    <a href="komissar.html">Korish uchun <br> ustiga bosing</a>
+                </li>
+                <li class="rollar_item">
+                    <h3 class="rol">Doctor</h3>
+
+                    <a href="doctor.html">Korish uchun <br> ustiga bosing</a>
+                </li>
+                <li class="rollar_item">
+                    <h3 class="rol"> Kezuvchi</h3>
+                    <a href="kezuvchi.html">Korish uchun <br> ustiga bosing</a>
+                </li>
+                <li class="rollar_item">
+                    <h3 class="rol"> Mafiyalar</h3>
+                    <a href="mafiyalar.html">Korish uchun <br> ustiga bosing</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <h4><span class="komissar_span">Qisqacha reklama bizda:</span> <br> Telegram premium <br> Telegram stars <br> Yoki giftlarni ham sotib
+                olishinigz mumkin <br> boglanish ucun pastdagi telegram yoki instagram orqali aloqaga chiqing   </h4>
+            <div class="media">
+                <div class="telegram">
+                    <a target="_blank" href="https://t.me/Ulugbek_devv"><img class="telegram"
+                            src="./images/telegram.png" alt="fvcx"></a>
+                </div>
+                <div class="telegram">
+                    <a target="_blank" href="https://www.instagram.com/ulugbek_devv/"><img class="telegram"
+                            src="./images/instaa.png  " alt="fvcx"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+    const items = document.querySelectorAll('.rollar_item');
+    items.forEach((item, index) => {
+        item.style.opacity = "0";
+        item.style.transform = "translateY(40px)";
+        item.style.transition = "0.6s ease";
+
+        setTimeout(() => {
+            item.style.opacity = "1";
+            item.style.transform = "translateY(0)";
+        }, index * 200);
+    });
+    const header = document.querySelector('.header_blok');
+    header.style.opacity = "0";
+    header.style.transform = "translateY(-20px)";
+    header.style.transition = "0.8s ease";
+
+    setTimeout(() => {
+        header.style.opacity = "1";
+        header.style.transform = "translateY(0)";
+    }, 100);
+    items.forEach(item => {
+        item.addEventListener("mouseenter", () => {
+            item.style.transform = "scale(1.05)";
+        });
+
+        item.addEventListener("mouseleave", () => {
+            item.style.transform = "scale(1)";
+        });
+    });
+    const icons = document.querySelectorAll('.telegram');
+
+    icons.forEach(icon => {
+        icon.style.transition = "0.3s ease";
+
+        icon.addEventListener("mouseenter", () => {
+            icon.style.transform = "scale(1.2) rotate(5deg)";
+        });
+
+        icon.addEventListener("mouseleave", () => {
+            icon.style.transform = "scale(1) rotate(0deg)";
+        });
+    });
+</script>
+
+<script>
+  function createParticles() {
+    const container = document.getElementById("particles");
+
+    for (let i = 0; i < 50; i++) {
+      const p = document.createElement("div");
+      p.classList.add("particle");
+
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.animationDuration = 1 + Math.random() * 10 + "s";
+      p.style.animationDelay = Math.random() * 2 + "s";
+      p.style.opacity = Math.random();
+
+      container.appendChild(p);
+    }
+  }
+
+  createParticles();
+</script>
+
+
+</body>
+</html>
